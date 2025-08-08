@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magnum:Indulge in Cool🍦</title>
+    <style>
+      body {
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+          "Lucida Sans", Arial, sans-serif;
+        background: linear-gradient(to right, #f6b61e, #ffebaf);
+        color: #743c08;
+      }
+
+      h1 {
+        text-align: center;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        color: #dba03b;
+      }
+      h2 {
+        text-align: center;
+        border: 1px solid #dba03b;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: #fbf8dd;
+      }
+
+      img {
+        display: block;
+        margin: 0 auto;
+        max-width: 80%;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        margin-bottom: 30px;
+      }
+
+      p {
+        line-height: 1.5;
+        font-size: 18px;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        margin: 40px 0 10px;
+      }
+      .learn_more {
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+        text-align: end;
+        text-decoration: none;
+        color: #a16015;
+        font-size: smaller;
+      }
+      .learn_more :hover {
+        text-decoration: underline;
+      }
+      button {
+        display: block;
+        background: #806d3d;
+        margin: 0 auto;
+        color: #1f0601;
+        font-size: 18px;
+        padding: 15px 30px;
+        border-radius: 15px;
+        border: none;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        transition: all 200ms ease-in-out;
+        box-shadow: rgba(165, 148, 69, 0.08) 0px 8px 8px 0;
+      }
+      button:hover {
+        opacity: 0.9;
+        cursor: pointer;
+      }
+      .text-box {
+        background-color: #a16015;
+        border-radius: 20px;
+        padding: 60px 40px;
+        margin: 20;
+        border: 2px solid #1f0601;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+      }
+      .highlight {
+        font-size: 15px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+        color: #f4b300;
+        font-weight: 300;
+        line-height: 1.5;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 50px;
+      }
+      .footer {
+        text-align: center;
+        font-size: 13px;
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+          "Lucida Sans", Arial, sans-serif;
+        color: antiquewhite;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>I love Ice-cream</h1>
+      <h2>Especially <em> Magnum!</em></h2>
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/161/914/original/MAGNUMCoverNew_1500x.jpg?1743452158"
+        alt="Magnum Ice-Cream"
+        width="400"
+      />
+      <div class="text-box">
+        <p>
+          The <strong>Magnum </strong> brand has become renowned for pleasure
+          and ice cream decadence around the world. To <strong> Magnum</strong>,
+          pleasure really is everything! It can be found in both the smallest
+          and biggest things, and the brand wants to take your pleasure to the
+          highest level possible.
+          <br />
+          <br />
+          <span class="highlight">
+            <em
+              >Indulge in the exquisite taste of Magnum, where velvety smooth
+              vanilla ice cream meets a rich, decadent chocolate coating.
+            </em>
+          </span>
+        </p>
+        <br />
+        <a
+          href="https://en.wikipedia.org/wiki/Magnum_(ice_cream)#:~:text=In%20April%202013%2C%20Magnum%20ice,it%20expanded%20to%20national%20distribution."
+          target="_blank"
+          class="learn_more"
+        >
+          Learn more on Wikipedia
+        </a>
+        <button class="Buy-Magnum">Buy a Magnum Now</button>
+        <p class="footer">
+          <em> Coded by Nokwethaba Mthenjana</em>
+        </p>
+        <script>
+          document
+            .querySelector(".Buy-Magnum")
+            .addEventListener("click", function () {
+              let userAge = prompt("Please enter your age:");
+
+              if (userAge >= 18) {
+                alert("You can buy a Magnum on the Magnum website");
+              } else {
+                alert("You must be 18 or older to purchase.☹️");
+              }
+            });
+        </script>
+      </div>
+    </div>
+  </body>
+</html>

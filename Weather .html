@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cape Town Weather</title>
+    <style>
+      h1 {
+        text-align: center;
+        color: lightskyblue;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 34px;
+        display: block;
+        line-height: 48px;
+        margin: 0 auto;
+        font-weight: bold;
+        unicode-bidi: isolate;
+      }
+      h2 {
+        text-align: center;
+        font-size: 34px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: lighter;
+        display: block;
+        line-height: 48px;
+        margin: 0 auto;
+        unicode-bidi: isolate;
+      }
+
+      h3 {
+        text-align: center;
+        display: block;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 18px;
+        unicode-bidi: isolate;
+      }
+      ul {
+        padding: 0;
+      }
+      li {
+        text-align: center;
+        list-style: none;
+        unicode-bidi: isolate;
+        transition: all 200ms ease-in-out;
+        padding: 10px 0;
+        border-radius: 10px;
+        margin: 0 auto;
+        max-width: 400px;
+      }
+      li:hover {
+        background: #fffbef;
+      }
+
+      p {
+        font-size: 16px;
+        text-align: center;
+        opacity: 0.7;
+        font-family: "Courier New", Courier, monospace;
+      }
+      button {
+        display: block;
+        border: 1px solid lightskyblue;
+        cursor: pointer;
+        color: #fff;
+        border-radius: 30px;
+        transition: all 200ms ease-in-out;
+        background: lightskyblue;
+        margin: 20px auto;
+        font-size: 16px;
+        box-shadow: 1px 5px 5px rgba(37, 39, 89, 0.08) 0px 8px 8px 0;
+        line-height: 22px;
+        padding: 16px 24px;
+        cursor: pointer;
+      }
+      button.hover {
+        color: white;
+        background: lightskyblue;
+        border: 1px solid lightskyblue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>
+      🌦️
+      <br />
+      Currently 19° in Cape Town
+    </h1>
+    <h2>
+      13° /
+      <strong> 24° </strong>
+    </h2>
+    <ul>
+      <li>
+        <h3>⛈️ Tuesday</h3>
+        <p>
+          10° /
+          <strong> 22° </strong>
+        </p>
+      </li>
+      <li>
+        <h3>🌥️ Wednesday</h3>
+        <p>
+          22° /
+          <strong> 16°</strong>
+        </p>
+      </li>
+      <li>
+        <h3>☀️Thursday</h3>
+        <p>
+          26° /
+          <strong> 17° </strong>
+        </p>
+      </li>
+    </ul>
+
+    <button>Change city</button>
+    <p>Coded by Nokwethaba Mthenjana</p>
+    <script>
+      function ChangeCity() {
+        let City = prompt("Which city do you live in?");
+        let Temperature = prompt("What temperature is it?");
+
+        let h1 = document.querySelector("h1");
+        h1.innerHTML;
+
+        if (Temperature < 0) {
+          h1.innerHTML = "😔 <br /> Currently " + Temperature + "°C in " + City;
+        } else {
+          h1.innerHTML =
+            "😆 <br /> Currently  " + Temperature + "°C in " + City;
+        }
+      }
+
+      let ChangeCityButton = document.querySelector("button");
+      ChangeCityButton.addEventListener("click", ChangeCity);
+    </script>
+  </body>
+</html>
